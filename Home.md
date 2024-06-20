@@ -93,4 +93,12 @@ region Slovenia {
 V konzoli se kot izhod izpiše tudi zgrajen GeoJSON format lokacij in geovizualnih oblik v obliki niza. Niz prekopiramo in ga prilepimo na spletno mesto [geojson.io](https://geojson.io/#map=2/0/20), da opazimo grafično uprizoritev podatkov.
 
 # Dokumentacija izvedenih lastnosti
-Simple text...
+## Leksikalni in sintaktični analizator
+Namen implementacije:
+Preverjanje leksikalnih simbolov v vhodni datoteki in njihovo sintaktično veljavnost, ter predstavitev podatkov v grafični obliki.
+
+Način implementacije:
+Scanner bere posamezne simbole in preverja njihovo veljavnost.
+Parser analizira strukturo vnosov in preverja njihovo skladnost s predpisano sintakso.
+Sočasno generiranje GeoJSON niza.
+
