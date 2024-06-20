@@ -29,10 +29,14 @@ Odprite GitHub in pojdite na stran projekta elektropolnilnice-analyser.
 Kliknite na gumb "Code" in nato na ikono za kopiranje URL-ja repozitorija.
 Odprite ukazno vrstico in zaženite naslednji ukaz za kloniranje repozitorija:
 
-bash`git clone https://github.com/iMinusPlus/elektropolnilnice-analyser.git`
+```bash
+git clone https://github.com/iMinusPlus/elektropolnilnice-analyser.git
+```
 
 Pojdite v v imenik kloniranega repozitorija:
-bash`cd elektropolnilnice-analyser`
+```bash
+cd elektropolnilnice-analyser
+```
 
 2. Odprtje projekta v Razvojnem okolju
 Zaženite Razvojno okolje.
@@ -50,11 +54,18 @@ IntelliJ IDEA bo zgradil in zagnal projekt.
 
 6. Spreminjanje vhodne datoteke
 V glavni funkciji main, kjer je uporabljena funkcija ReadFile, vnesemo željeno datoteko.
-`println("Leksikalni analizator: ")
+```kotlin
+println("Leksikalni analizator: ")
+printTokens(Scanner(BNF, readFile("Elektropolnilnice_Primer05.txt").byteInputStream()), System.out)
+
+val parser = Parser(Scanner(BNF, readFile("Elektropolnilnice_Primer01.txt").byteInputStream()))
+println("Sintakticni analizator. Uspesnost parserja: "+parser.start())
+```
+println("Leksikalni analizator: ")
     printTokens(Scanner(BNF, readFile("Elektropolnilnice_Primer05.txt").byteInputStream()), System.out)
 
     val parser = Parser(Scanner(BNF, readFile("Elektropolnilnice_Primer01.txt").byteInputStream()))
-    println("Sintakticni analizator. Uspesnost parserja: "+parser.start())`
+    println("Sintakticni analizator. Uspesnost parserja: "+parser.start())
 
 
 # Ključni primeri uporabe
