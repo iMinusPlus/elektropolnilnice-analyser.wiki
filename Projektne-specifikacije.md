@@ -1,4 +1,3 @@
-# Projektne specifikacije
 ## Opredelitev namena študentskega projekta
 Cilj študentskega projekta je razviti orodje za generiranje GeoJSON-a, ki bo služilo kot platforma za vizualizacijo in analizo podatkov o zasedenosti električnih polnilnic za avtomobile. Ciljne skupine vključujejo:
 * **Uporabnike električnih avtomobilov**: Potrebujejo informacije o zasedenosti in razpoložljivosti polnilnic.
